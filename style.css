@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: 'Vazirmatn', sans-serif;
+background: radial-gradient(circle, #17133b, #050510);
+color: white;
+min-height: 100vh;
+text-align: center;
+overflow-x: hidden;
+}
+
+header {
+padding: 30px 15px;
+}
+
+header h1 {
+font-size: 35px;
+color: #f9d976;
+margin-bottom: 10px;
+}
+
+header p {
+color: #bdb9e8;
+}
+
+.space {
+width: 100%;
+height: 430px;
+display: flex;
+justify-content: center;
+align-items: center;
+overflow: hidden;
+}
+
+.system {
+width: 340px;
+height: 340px;
+position: relative;
+}
+
+.sun {
+position: absolute;
+width: 65px;
+height: 65px;
+background: radial-gradient(circle, #fff4a3, #ff9900, #ff4500);
+border-radius: 50%;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+box-shadow: 0 0 25px #ffae00, 0 0 60px #ff6500;
+z-index: 5;
+}
+
+.orbit {
+position: absolute;
+border: 1px solid rgba(255, 255, 255, 0.25);
+border-radius: 50%;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+}
+
+.orbit-one {
+width: 120px;
+height: 120px;
+}
+
+.orbit-two {
+width: 220px;
+height: 220px;
+}
+
+.orbit-three {
+width: 330px;
+height: 330px;
+}
+
+.planet {
+position: absolute;
+border-radius: 50%;
+cursor: pointer;
+transition: box-shadow 0.3s, scale 0.3s;
+top: 50%;
+left: 0;
+transform: translate(-50%, -50%);
+}
+
+.planet:hover {
+scale: 1.3;
+z-index: 10;
+}
+
+.mercury {
+width: 15px;
+height: 15px;
+background: #aaa29a;
+box-shadow: 0 0 12px #aaa29a;
+}
+
+.earth {
+width: 25px;
+height: 25px;
+background: radial-gradient(circle at 30% 30%, #7de3ff, #1264bb, #07315c);
+box-shadow: 0 0 15px #168cff;
+}
+
+.neptune {
+width: 30px;
+height: 30px;
+background: radial-gradient(circle at 30% 30%, #9deaff, #1754d5, #061b76);
+box-shadow: 0 0 18px #176bff;
+}
+
+.controls {
+margin: 15px;
+}
+
+button {
+background: linear-gradient(135deg, #7857ff, #3c27a8);
+border: none;
+color: white;
+padding: 12px 30px;
+border-radius: 25px;
+font-family: inherit;
+font-size: 16px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+transform: scale(1.06);
+box-shadow: 0 0 20px #7857ff;
+}
+
+.info-box {
+width: 85%;
+max-width: 450px;
+margin: 20px auto;
+padding: 20px;
+background: rgba(255, 255, 255, 0.08);
+border: 1px solid rgba(255, 255, 255, 0.15);
+border-radius: 15px;
+min-height: 100px;
+}
+
+.info-box h2 {
+color: #f9d976;
+margin-bottom: 10px;
+font-size: 20px;
+}
+
+.info-box p {
+color: #ddd;
+line-height: 1.9;
+}
+
+footer {
+padding: 25px;
+color: #8580ad;
+font-size: 13px;
+}
+
+/* انیمیشن چرخش منظومه */
+
+.system.spin {
+animation: rotate 24s linear infinite;
+}
+
+.system.spin .planet {
+animation: counter 24s linear infinite;
+}
+
+@keyframes rotate {
+to {
+rotate: 360deg;
+}
+}
+
+@keyframes counter {
+to {
+rotate: -360deg;
+}
+}
+
+/* پس زمینه ستاره‌ای */
+
+.stars {
+position: fixed;
+inset: 0;
+pointer-events: none;
+background-image:
+radial-gradient(white 1px, transparent 1px),
+radial-gradient(#aaaaff 1px, transparent 1px);
+background-size: 70px 70px, 110px 110px;
+background-position: 0 0, 35px 35px;
+opacity: 0.4;
+z-index: -1;
+}
+
+@media (max-width: 400px) {
+.system {
+transform: scale(0.85);
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+.system.spin,
+.system.spin .planet {
+animation: none;
+}
+}
