@@ -2,55 +2,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>جهان سه‌بعدی</title>
+    <title>منظومه شمسی | جهان سه‌بعدی</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body><div class="stars"></div>
 
 <header>
-    <h1>منظومه شمسی</h1>
-    <p>به دنیای شگفت‌انگیز سیاره‌ها خوش آمدی</p>
+    <h1>🌌 منظومه شمسی</h1>
+    <p>سفری شگفت‌انگیز میان هشت سیاره منظومه شمسی</p>
 </header>
 
 <main>
-    <div class="space">
-        <div class="system" id="system">
 
-            <div class="sun"></div>
+    <section class="solar-section">
 
-            <div class="orbit orbit-one">
-                <div class="planet mercury" data-name="عطارد"
-                     data-info="عطارد نزدیک‌ترین سیاره به خورشید است.">
+        <div class="solar-system">
+
+            <div class="system" id="system">
+
+                <div class="sun" title="خورشید"></div>
+
+                <div class="orbit orbit-1">
+                    <button class="planet mercury" data-planet="mercury" aria-label="عطارد"></button>
                 </div>
-            </div>
 
-            <div class="orbit orbit-two">
-                <div class="planet earth" data-name="زمین"
-                     data-info="زمین خانه ماست و تنها سیاره شناخته‌شده دارای حیات است.">
+                <div class="orbit orbit-2">
+                    <button class="planet venus" data-planet="venus" aria-label="زهره"></button>
                 </div>
-            </div>
 
-            <div class="orbit orbit-three">
-                <div class="planet neptune" data-name="نپتون"
-                     data-info="نپتون یکی از دورترین سیاره‌های منظومه شمسی از خورشید است.">
+                <div class="orbit orbit-3">
+                    <button class="planet earth" data-planet="earth" aria-label="زمین"></button>
                 </div>
+
+                <div class="orbit orbit-4">
+                    <button class="planet mars" data-planet="mars" aria-label="مریخ"></button>
+                </div>
+
+                <div class="orbit orbit-5">
+                    <button class="planet jupiter" data-planet="jupiter" aria-label="مشتری"></button>
+                </div>
+
+                <div class="orbit orbit-6">
+                    <button class="planet saturn" data-planet="saturn" aria-label="زحل"></button>
+                </div>
+
+                <div class="orbit orbit-7">
+                    <button class="planet uranus" data-planet="uranus" aria-label="اورانوس"></button>
+                </div>
+
+                <div class="orbit orbit-8">
+                    <button class="planet neptune" data-planet="neptune" aria-label="نپتون"></button>
+                </div>
+
             </div>
 
         </div>
-    </div>
 
-    <div class="controls">
-        <button id="toggleBtn">توقف چرخش</button>
-    </div>
+        <div class="controls">
+            <button id="toggleBtn">⏸ توقف چرخش</button>
+        </div>
 
-    <div class="info-box" id="infoBox">
-        <h2>روی یکی از سیاره‌ها کلیک کن</h2>
-        <p>اطلاعات سیاره انتخاب‌شده اینجا نمایش داده می‌شود.</p>
-    </div>
+        <p class="hint">برای مشاهده اطلاعات، روی یکی از سیاره‌ها بزن.</p>
+
+    </section>
+
+    <section class="info-section" id="infoBox" aria-live="polite">
+
+        <div class="welcome">
+            <div class="welcome-icon">🪐</div>
+            <h2>به منظومه شمسی خوش آمدی!</h2>
+            <p>
+                یکی از هشت سیاره را انتخاب کن تا با اطلاعات علمی،
+                مشخصات و ویژگی‌های جالب آن آشنا شوی.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="planet-list">
+
+        <h2>سیاره‌های منظومه شمسی</h2>
+
+        <div class="planet-buttons">
+
+            <button data-select="mercury">عطارد</button>
+            <button data-select="venus">زهره</button>
+            <button data-select="earth">زمین</button>
+            <button data-select="mars">مریخ</button>
+            <button data-select="jupiter">مشتری</button>
+            <button data-select="saturn">زحل</button>
+            <button data-select="uranus">اورانوس</button>
+            <button data-select="neptune">نپتون</button>
+
+        </div>
+
+    </section>
+
 </main>
 
 <footer>
-    ساخته شده توسط Sezar
+    ساخته شده با HTML، CSS و JavaScript
+    <br>
+    یک سفر کوچک به دنیای بزرگ فضا 🚀
 </footer>
 
 <script src="script.js"></script>
